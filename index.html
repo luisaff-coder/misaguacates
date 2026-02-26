@@ -3,9 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>¡Este es tu Sitio!</title>
+    <title>Links a secciones en la página</title>
 </head>
+<style>
+    img {
+        width: 150px;
+        height: 150px;
+    }
+    #seccion1{
+        background-color: #f0f0f0;
+        padding: 10px;
+    }
+    #seccion2{
+        background-color: #d0d0d0;
+        padding: 10px;
+    }
+    #seccion3{
+        background-color: #b0b0b0;
+        padding: 10px;
+    }
+    #seccion4{
+        background-color: #909090;
+        padding: 10px;
+    }
+    a:hover{
+        color:red;
+    }
+    
+</style>
 <body>
-    <h1>Hola CECATI 132, gran curso.</h1>
+    <h1 id="arriba">Links a partes en la misma página</h1>
+    <section>
+        <ul>
+            <li><a href="https://www.cecati132.edu.mx">Sección 1 - CECATI 132</a></li>
+            <li><a href="index.html">Sección 2 - Index </a></li>
+            <li><a href="listas.html">Sección 3 - Listas</a></li>
+            <li><a href="practica1.html">Sección 4 - Practica 1</a></li>
+            <li><a href="htmlconcss.html">Sección 5 - HMLS con CSS</a></li>
+        </ul>
+    </section>
+    <section id="seccion1">
+        <h2>Sección 1 - FOTOS</h2>
+        <img src="imagenes/fotocita.jpg" alt="CECATI 132">
+        <img src="imagenes/logo-cecati132.png" alt="Logotipo de CECATI 132">
+        <img src="imagenes/miniatura.jpg" alt="CSS & HTML">
+    </section>
+    <section id="seccion2">
+        <h2>Sección 2 - VIDEOS</h2>
+        <video width="200" height="150" controls> <source src="imagenes/MientrasTanto.mp4" type="video/webm">No soporta video.</video>
+        
+    </section>
+    <section id="seccion3">
+        <h2>Sección 3 - AUDIOS</h2>
+        <audio controls>
+            <source src="imagenes/Fondoooo.mp3" type="audio/mp3">
+            <p>No soporta audio HTML5. Aquí la<a href="Fondo.mp3">liga al audio</a>.</p>
+        </audio>
+    </section>
+    <div>
+        <h1><a name="seccion4">Sección 4</a></h1>
+        <p>Regresar al <a href="#arriba">inicio</a></p>
+    </div>
 </body>
 </html>
