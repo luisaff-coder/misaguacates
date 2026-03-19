@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Simple Selectors</title>
+<style>
+  /* all h2 elements */
+  h2 {
+    color: red;
+    text-align: center;
+  }
+  /*Todos los que van resaltados con class="highlight"*/
+  .highlight {
+    font-size:20px;
+    font-weight:bold;
+    font-style:italic;
+    background-color:green;
+    opacity:.7;
+  }
+  /*Elemento con el identificador="puntoMain"*/
+  #puntoMain {
+    font-size:24px;
+    font-weight:bold;
+    background-color:red;
+    opacity:.6;
+  }
+  /*Todos los párrafos y elementos h1*/
+  p,h1 {
+    color:blue;
+    text-align:center;
+  }
+  /* article p
+  article>p{ 
+    color:orange;
+    font-size: 25px;
+  }
+  */
+  
+  .hola::first-line {
+    color:orange;
+    font-size: 15px;
+  }
+  
+</style>
+</head>
+<body>
+  <a href="../index.html">Volver</a>
+  <h1>Título: Selectores Simples</h1>
+  <h2 class="subencabezado">Subencabezado 1</h2>
+  <p class="highlight">CSS permite agrupar varios selectores en una regla, separándolos con comas.</p>
+  <p class="highlight">Párrafo con el atributo class="highlight".</p>
+  <h2 class="subencabezado">Subencabezado 2</h2>
+  <p>Esta lección trata sobre las hojas de estilo en cascada o CSS (Cascading Style Sheets). Veremos también cómo resolver conflictos en las reglas, el modelo de caja y las técnicas de diseño CSS. Luego aprenderemos a usar consultas de medios y sitios web que responden al código sin ningún marco, para así tener buenos fundamentos o bases de CSS, y poder comprender el uso de Bootstrap, uno de los framework receptivo CSS más populares.</p>
+  <div>
+    Este es el punto principal de todo el artículo. Por lo tanto, atributo
+    <span id="puntoMain">id="puntoMain".</span>
+  </div>
+  <article>
+    <p class="hola">Este tema trata sobre las hojas de estilo en cascada o CSS (cascading Style Sheets). Aquí vemos los conceptos básicos, la resolución de conflictos de reglas, el modelo de caja y las técnicas de diseño CSS. Luego se ven consultas de medios y sitios web que responden al código sin ningún marco, pues sería un error saltar directamente a un framework receptivo como Bootstrap sin entender primero los fundamentos o bases de las CSS error saltar directamente a un framework receptivo como Bootstrap sin entender primero los fundamentos o bases de las CSS.</p>
+  </article>
+</body>
+</html>

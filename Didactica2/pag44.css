@@ -1,0 +1,22 @@
+        *{
+            margin:5px;
+        }
+        .todos{
+            margin: 0;
+            padding: 5px;
+            background-color:aquamarine;
+        }
+        .todos>h1, .navegador {
+            margin:10px;
+        }
+        .navegador{
+            background-color: white;
+        }
+        .navegador>h2, article p{
+            margin: 4px;
+            font-size: 90%;
+        }
+        article :first-child{
+            font-weight: bold;
+            color:blueviolet;
+        }

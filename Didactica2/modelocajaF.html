@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>El Modelo HTML de Caja</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+  }
+  body {
+    background-color:gray;
+  }
+  #caja {
+    background-color:blue;
+    padding:10px 30px 10px 30px; /*top right bottom left*/
+    padding:15px;
+    border:5px solid black;
+    width: 300px;
+    height: 50px;
+    margin-top:20px;
+    overflow: auto;
+
+    /* border: 20px solid black;*/
+    /*margin: 40px;*/
+    /*margin-top:50px;*/
+    /*width: 300px;*/
+    /* box-sizing: border-box;*/
+  }
+  #contenido {
+    background-color:#90EE90; /*green*/
+  }
+  h1 {
+    margin-bottom:30px;
+  }
+  img{
+    display:block;
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+  }
+</style>
+</head>
+<body>
+  <a href="../index.html">Volver</a>
+  <h1>El Modelo HTML de caja</h1>
+  <div id="caja">
+    <div id="contenido">Aquí vamos a ver el Modelo de Caja de HTML. Este div es un ejemplo para el diseño de párrafos.</div>
+  </div>
+  <!--Centrar una imagen-->
+  <img src="../recursos/fotocita.jpg" alt="Modelo de caja">
+</body>
+</html>
