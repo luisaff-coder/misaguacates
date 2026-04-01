@@ -1,118 +1,127 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Links a secciones en la página</title>
-    <link rel="stylesheet" href="estilos.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Oxygen:wght@300;400;700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<!--Cambiar nombre a "index-viejo.html"-->
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machado Souvenirs</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<!--Boton Boostrap 5 para que funcione menú de hamburguesa
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bigelow+Rules&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
 </head>
-<style>
-    body{
-        background-color: darkslategrey;
-        color:white;
-        font-family: 'Oxygen', sans-serif;
-    }
-    a{
-        color:white;
-    }
-    img {
-        width: 150px;
-        height: 150px;
-    }
-    #seccion1{
-        background-color: #f0f0f0;
-        padding: 10px;
-        color:black;
-    }
-    #seccion2{
-        background-color: #d0d0d0;
-        padding: 10px;
-        color:black;
-    }
-    #seccion3{
-        background-color: #b0b0b0;
-        padding: 10px;
-        color:black;
-    }
-    #seccion4{
-        background-color: #909090;
-        padding: 10px;
-    }
-    a:hover{
-        color:red;
-    }
-    a{
-        text-decoration: none;
-    }
-    
-</style>
 <body>
-    <h1 id="arriba">Links a otras páginas</h1>
-    <section>
-        <ul>
-            <li>Secuencia Didáctica 1: Elementos de la Web y GitHub</li>
-            <ol>
-                <li>Hola</li>
-                <li>Hola</li>
-            </ol>
-            <li>Secuencia Didáctica 2: Lenguajes HTML y CSS</li>
-            <ol>
-                <li><a href="Didactica2/listas.html">Listas</a></li>
-                <li><a href="Didactica2/practica1.html">Práctica 1</a></li>
-                <li><a href="Didactica2/htmlconcssF.html">HTML con CSS - Alerta</a></li>
-                <li><a href="Didactica2/cssSintaxisF.html">HTML con CSS 2</a></li>
-                <li><a href="Didactica2/hola.html">HTML con CSS 3</a></li>
-                <li><a href="Didactica2/selectoresF.html">HTML & CSS - Selectores</a></li>
-                <li><a href="Didactica2/pag43.html">HTML & CSS - Selectores 2</a></li>
-                <li><a href="Didactica2/elementoconclaseF.html">HTML & CSS - Combinación de Selectores CSS</a></li>
-                <li><a href="Didactica2/selectorhijoF.html">HTML & CSS - Selector CSS Hijo</a></li>
-                <li><a href="Didactica2/luna-sol.html">HTML & CSS - Luna-sol</a></li>
-                <li><a href="Didactica2/selectordescendF.html">Selectores CSS descendientes</a></li>
-                <li><a href="Didactica2/pseudoselectoresF.html">Selectores de pseudo-clase</a></li>
-                <li><a href="Didactica2/confliorigenF.html">Confliorigen</a></li>
-                <li><a href="Didactica2/estilotextoF.html">Colores rgb</a></li>
-                <li><a href="Didactica2/tamañoF.html">Tamaño texto</a></li>
-                <li><a href="Didactica2/index2.html">Index 2 - padding, margin, border</a></li>
-                <li><a href="Didactica2/modelocajaF.html">Modelo caja</a></li>
-                <li><a href="Didactica2/backgroundF.html">Background</a></li>
-                <li><a href="Didactica2/flotarF.html">Flotar elementos</a></li>
-                <li><a href="Didactica2/2columnasF.html">Diseño de 2 columnas</a></li>
-                <li><a href="Didactica2/posicionamF.html">Posicionamiento relativos y absolutos</a></li>
-                <li><a href="Didactica2/indexCSS.html">Repaso CSS</a></li>
-                <li><a href="Didactica2/cosas.html">DOM</a></li>
-            </ol>
-            <li>Secuencia Didáctica 3: Diseño Responsivo, Framework Web & Publicar Sitio Web 1ª parte</li>
-            <ol>
-                <li><a href="Didactica3/mediaqueriesF.html">Consultas de Medios</a></li>
-                <li><a href="Didactica3/responsivoF.html">Diseño responsivo</a></li>
-            </ol>
-        </ul>
-        
-    </section>
-    <section id="seccion1">
-        <h2>Sección 1 - FOTOS</h2>
-        <img src="recursos/fotocita.jpg" alt="CECATI 132">
-        <img src="recursos/logo-cecati132.png" alt="Logotipo de CECATI 132">
-        <img src="recursos/miniatura.jpg" alt="CSS & HTML">
-    </section>
-    <section id="seccion2">
-        <h2>Sección 2 - VIDEOS</h2>
-        <video width="200" height="150" controls> <source src="recursos/MientrasTanto.mp4" type="video/webm">No soporta video.</video>
-        
-    </section>
-    <section id="seccion3">
-        <h2>Sección 3 - AUDIOS</h2>
-        <audio controls>
-            <source src="recursos/Fondoooo.mp3" type="audio/mp3">
-            <p>No soporta audio HTML5. Aquí la<a href="Fondo.mp3">liga al audio</a>.</p>
-        </audio>
-    </section>
-    <div>
-        <h1><a name="seccion4">Sección 4</a></h1>
-        <p>Regresar al <a href="#arriba">inicio</a></p>
+  <header>
+    <nav id="header-nav" class="navbar navbar-default">
+      <div class="container">
+        <div class="navbar-header">
+          <a href="" class="pull-left visible-md visible-lg">
+            <div id="logotipo"></div>
+          </a>
+          <div class="navbar-brand"> <!--Permite hacerle clic-->
+            <a href=""><h1>El Patito Modosito</h1></a>
+            <p>
+              <img src="images/Logomini.png" alt="CECATI 132">
+              <span> CECATI 132</span>
+            </p>
+          </div>
+          <!--Boton Boostrap 5
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          -->
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+            data-target="#navcolapsable" aria-expanded="false">
+            <span class="sr-only">Menú Hamburguesa</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        </div> <!--Fin div navbar-header-->
+        <div id="navcolapsable" class="collapse navbar-collapse">
+          <ul id="navlista" class="nav navbar-nav navbar-right">
+            <!--No sirve
+            <li class="visible-xs active"><a href="index.html"><span class="glyphicon glyphicon-home"></span> Inicio</a></li>
+            -->
+            <li><a href="index.html"><span class="glyphicon glyphicon-home"></span><br class="hidden-xs"> Inicio</a></li>
+            <li class="active"><a href="categorias.html"><span class="glyphicon glyphicon-cutlery"></span><br class="hidden-xs"> Menu</a></li>
+            <li><a href="especiales.html"><span class="glyphicon glyphicon-heart"></span><br class="hidden-xs"> Especiales</a></li>
+            <li><a href=""><span class="glyphicon glyphicon-certificate"></span><br class="hidden-xs"> Premios</a></li>
+            <li id="phone" class="hidden-xs"><a href="tel:669-275-8424"><span>669-275-8424</span></a><div>* Envíos</div></li>
+          </ul> <!--Fin lista (Elementos del menú-->
+        </div> <!--Fin div navcolapsable(Todos los menús y botones de navegación)-->
+      </div> <!--Fin div container-->
+    </nav>
+  </header>
+  <div id="call-btn" class="visible-xs">
+    <a class="btn" href="tel:669-275-8424">
+      <span class="glyphicon glyphicon-earphone"></span>669-275-8424
+    </a>
+  </div>
+  <div id="xs-deliver" class="text-center visible-xs">*Envíos a domicilio</div>
+  <div id="contenidoprincipal" class="container">
+    <div class="jumbotron">
+      <img src="images/Jumbotron3.jpg" alt="Foto del restaurant" class="img-responsive visible-xs">
     </div>
+    <div id="mosaicosprin" class="row">
+      <div class="col-md-4 col-sm-6 col-xs-12">
+        <a href="categorias.html">
+          <div id="mosaicomenu">
+            <span>Menú Principal</span>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4 col-sm-6 col-xs-12">
+        <a href="especiales.html">
+          <div id="mosaicoesp">
+            <span>Especiales</span>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4 col-sm-12 col-xs-12">
+        <a href="index.html" target="_blank">
+          <div id="mosaicomapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.660631032584!2d-106.37808772490193!3d23.219035279036532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x869f52572261af63%3A0xc0de83836c93f3e!2sKarey%20Alimentos%20S.A.%20de%20C.V.!5e0!3m2!1ses-419!2smx!4v1774980686005!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <span>Mapa o Cómo llegar</span>
+          </div>
+        </a>
+      </div>
+    </div> <!--Fin div mosaicos de categorias principales-->
+  </div> <!--Fin div contenido principal-->
+  <footer class="panel-footer">
+    <div class="container">
+      <div class="row">
+        <section id="Horario" class="col-sm-4">
+          <span>Horario:</span><br>
+          Martes-Jueves: 08:00am-10:00pm<br>
+          Viernes-Sábado: 08:00am-11:00pm<br>
+          Lunes: Cerrado
+          <hr class="visible-xs">
+        </section>
+        <section id="Domicilio" class="col-sm-4">
+          <span>Domicilio:</span><br>
+          Sixto Osuna 34, Plazuela Machado<br>
+          Centro 82000, Mazatlán, Mex.
+          <p>*Enviamos a domicilio dentro de un área de 10km</p>
+          <hr class="visible-xs">
+        </section>
+        <section id="Opiniones" class="col-sm-4">
+          <p>"¡El mejor ambiente, buenos precios!"</p>
+          <p>"¡Bonita plazuela al aire libre.!"</p>
+        </section>
+      </div>
+      <div class="text-center">&copy;COURSERA CECATI 132</div>
+      </div>
+    </div> <!--Fin div container-->
+  </footer>
+  <script src="js/jquery-1.11.3.min.js"></script> 
+  <script src="js/bootstrap.min.js"></script> 
+  <script src="js/script.js"></script> 
+  <!--Boton Boostrap 5 para que funcione menú de hamburguesa
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  -->
 </body>
 </html>

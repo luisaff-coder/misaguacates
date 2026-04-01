@@ -1,0 +1,119 @@
+<!--Cambiar nombre a "index.html"-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links a secciones en la página</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Oxygen:wght@300;400;700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<style>
+    body{
+        background-color: darkslategrey;
+        color:white;
+        font-family: 'Oxygen', sans-serif;
+    }
+    a{
+        color:white;
+    }
+    img {
+        width: 150px;
+        height: 150px;
+    }
+    #seccion1{
+        background-color: #f0f0f0;
+        padding: 10px;
+        color:black;
+    }
+    #seccion2{
+        background-color: #d0d0d0;
+        padding: 10px;
+        color:black;
+    }
+    #seccion3{
+        background-color: #b0b0b0;
+        padding: 10px;
+        color:black;
+    }
+    #seccion4{
+        background-color: #909090;
+        padding: 10px;
+    }
+    a:hover{
+        color:red;
+    }
+    a{
+        text-decoration: none;
+    }
+    
+</style>
+<body>
+    <h1 id="arriba">Links a otras páginas</h1>
+    <section>
+        <ul>
+            <li>Secuencia Didáctica 1: Elementos de la Web y GitHub</li>
+            <ol>
+                <li>Hola</li>
+                <li>Hola</li>
+            </ol>
+            <li>Secuencia Didáctica 2: Lenguajes HTML y CSS</li>
+            <ol>
+                <li><a href="Didactica2/listas.html">Listas</a></li>
+                <li><a href="Didactica2/practica1.html">Práctica 1</a></li>
+                <li><a href="Didactica2/htmlconcssF.html">HTML con CSS - Alerta</a></li>
+                <li><a href="Didactica2/cssSintaxisF.html">HTML con CSS 2</a></li>
+                <li><a href="Didactica2/hola.html">HTML con CSS 3</a></li>
+                <li><a href="Didactica2/selectoresF.html">HTML & CSS - Selectores</a></li>
+                <li><a href="Didactica2/pag43.html">HTML & CSS - Selectores 2</a></li>
+                <li><a href="Didactica2/elementoconclaseF.html">HTML & CSS - Combinación de Selectores CSS</a></li>
+                <li><a href="Didactica2/selectorhijoF.html">HTML & CSS - Selector CSS Hijo</a></li>
+                <li><a href="Didactica2/luna-sol.html">HTML & CSS - Luna-sol</a></li>
+                <li><a href="Didactica2/selectordescendF.html">Selectores CSS descendientes</a></li>
+                <li><a href="Didactica2/pseudoselectoresF.html">Selectores de pseudo-clase</a></li>
+                <li><a href="Didactica2/confliorigenF.html">Confliorigen</a></li>
+                <li><a href="Didactica2/estilotextoF.html">Colores rgb</a></li>
+                <li><a href="Didactica2/tamañoF.html">Tamaño texto</a></li>
+                <li><a href="Didactica2/index2.html">Index 2 - padding, margin, border</a></li>
+                <li><a href="Didactica2/modelocajaF.html">Modelo caja</a></li>
+                <li><a href="Didactica2/backgroundF.html">Background</a></li>
+                <li><a href="Didactica2/flotarF.html">Flotar elementos</a></li>
+                <li><a href="Didactica2/2columnasF.html">Diseño de 2 columnas</a></li>
+                <li><a href="Didactica2/posicionamF.html">Posicionamiento relativos y absolutos</a></li>
+                <li><a href="Didactica2/indexCSS.html">Repaso CSS</a></li>
+                <li><a href="Didactica2/cosas.html">DOM</a></li>
+            </ol>
+            <li>Secuencia Didáctica 3: Diseño Responsivo, Framework Web & Publicar Sitio Web 1ª parte</li>
+            <ol>
+                <li><a href="Didactica3/mediaqueriesF.html">Consultas de Medios</a></li>
+                <li><a href="Didactica3/responsivoF.html">Diseño responsivo</a></li>
+            </ol>
+        </ul>
+        
+    </section>
+    <section id="seccion1">
+        <h2>Sección 1 - FOTOS</h2>
+        <img src="recursos/fotocita.jpg" alt="CECATI 132">
+        <img src="recursos/logo-cecati132.png" alt="Logotipo de CECATI 132">
+        <img src="recursos/miniatura.jpg" alt="CSS & HTML">
+    </section>
+    <section id="seccion2">
+        <h2>Sección 2 - VIDEOS</h2>
+        <video width="200" height="150" controls> <source src="recursos/MientrasTanto.mp4" type="video/webm">No soporta video.</video>
+        
+    </section>
+    <section id="seccion3">
+        <h2>Sección 3 - AUDIOS</h2>
+        <audio controls>
+            <source src="recursos/Fondoooo.mp3" type="audio/mp3">
+            <p>No soporta audio HTML5. Aquí la<a href="Fondo.mp3">liga al audio</a>.</p>
+        </audio>
+    </section>
+    <div>
+        <h1><a name="seccion4">Sección 4</a></h1>
+        <p>Regresar al <a href="#arriba">inicio</a></p>
+    </div>
+</body>
+</html>
